@@ -1,1 +1,1 @@
-Line from main
+Git practice notes
